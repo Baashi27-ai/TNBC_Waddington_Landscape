@@ -17,3 +17,28 @@ tqdm>=4.65.0
 
 # Additional
 statsmodels>=0.14.0
+
+R_requirements.txt
+# Core packages
+ggplot2
+dplyr
+data.table
+
+# Machine learning
+umap
+FNN
+
+# Bioinformatics
+GSVA
+msigdbr
+GSEABase
+
+# Visualization
+pheatmap
+RColorBrewer
+
+# Additional
+tidyr
+stringr
+knitr
+rmarkdown
