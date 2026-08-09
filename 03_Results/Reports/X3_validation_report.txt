@@ -1,0 +1,43 @@
+================================================================================
+X3 — DRUG FORCES VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-09 10:09:08
+Drugs analyzed: 519
+Samples: 190
+
+--------------------------------------------------------------------------------
+FORCE VECTORS SUMMARY
+--------------------------------------------------------------------------------
+Mean force magnitude: 0.1248
+Std force magnitude: 0.0268
+Min force magnitude: 0.0823
+Max force magnitude: 0.2828
+
+--------------------------------------------------------------------------------
+TOP 10 DRUGS BY FORCE MAGNITUDE
+--------------------------------------------------------------------------------
+ 1. BRD-K79259477-001-04-9::2.5::HTS         mag=0.2828 | unknown | unknown
+ 2. BRD-K03243820-001-23-8::2.37::HTS        mag=0.2415 | unknown | unknown
+ 3. BRD-K44876623-001-03-7::2.5::HTS         mag=0.2341 | unknown | unknown
+ 4. BRD-K68346641-001-02-2::2.5::HTS         mag=0.2210 | unknown | unknown
+ 5. BRD-K03765900-001-01-9::2.499986292::MTS mag=0.2182 | unknown | unknown
+ 6. BRD-K33622447-066-01-9::2.5::HTS         mag=0.2145 | unknown | unknown
+ 7. BRD-K29968218-001-03-2::2.5::HTS         mag=0.2113 | unknown | unknown
+ 8. BRD-A29731977-001-04-5::2.5::HTS         mag=0.2081 | unknown | unknown
+ 9. BRD-K56334280-001-05-1::2.5::HTS         mag=0.2072 | unknown | unknown
+10. BRD-K83003151-057-02-4::2.35::HTS        mag=0.2048 | unknown | unknown
+
+--------------------------------------------------------------------------------
+MOA DISTRIBUTION
+--------------------------------------------------------------------------------
+    unknown: 519 drugs
+
+--------------------------------------------------------------------------------
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] Drug force vectors loaded
+[OK] Visualizations generated
+[OK] Validation report generated
+
+RECOMMENDATION: Proceed to X4 (Landscape Biology)

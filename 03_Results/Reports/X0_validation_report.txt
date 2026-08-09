@@ -1,0 +1,38 @@
+================================================================================
+X0 — STATE-SPACE CONSTRUCTION VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-09 08:48:39
+Samples: 190
+Features: 336
+UMAP dimensions: 3
+UMAP parameters: n_neighbors=15, metric=cosine
+KDE bandwidth: 0.2395
+Number of density peaks: 2
+
+--------------------------------------------------------------------------------
+DENSITY PEAKS
+--------------------------------------------------------------------------------
+Peak 1: (6.9446, 7.8717, 5.3416) density=0.1271
+Peak 2: (7.1684, 4.8995, 4.3323) density=0.0000
+
+--------------------------------------------------------------------------------
+SOFT ASSIGNMENTS SUMMARY
+--------------------------------------------------------------------------------
+Peak 1: 186 samples (97.9%)
+Peak 2: 4 samples (2.1%)
+
+Mean nearest peak probability: 1.0211
+Min nearest peak probability: 1.0000
+Max nearest peak probability: 2.0000
+
+--------------------------------------------------------------------------------
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] UMAP embedding successful (190 samples x 3D)
+[OK] Density estimation successful (KDE with optimal bandwidth)
+[OK] 2 density peaks identified
+[OK] Soft assignments computed
+[OK] Visualizations generated
+
+RECOMMENDATION: Proceed to X1 (Energy Landscape)
