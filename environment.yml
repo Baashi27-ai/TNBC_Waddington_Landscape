@@ -1,0 +1,20 @@
+name: tnbc_physics
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - plotly
+  - tqdm
+  - ipython
+  - jupyter
+  - pip
+  - pip:
+    - umap-learn
