@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Baashi"
+    given-names: "B."
+    email: "baasich27@gmail.com"
+    affiliation: "Independent Researcher"
+title: "TNBC Waddington Landscape: Continuous Physics-Based Modeling of Triple-Negative Breast Cancer"
+version: 2.0.0
+date-released: 2026-08-09
+url: "https://github.com/Baashi27-ai/TNBC_Waddington_Landscape"
+repository-code: "https://github.com/Baashi27-ai/TNBC_Waddington_Landscape"
+keywords:
+  - TNBC
+  - Waddington Landscape
+  - Cancer Biology
+  - Machine Learning
+  - Bioinformatics
+  - Drug Discovery
+license: MIT
+abstract: "A continuous Waddington landscape model for Triple-Negative Breast Cancer built from integrated multi-omics data, including energy-based dynamics, drug forces, reprogramming potential, and clinical translation."
