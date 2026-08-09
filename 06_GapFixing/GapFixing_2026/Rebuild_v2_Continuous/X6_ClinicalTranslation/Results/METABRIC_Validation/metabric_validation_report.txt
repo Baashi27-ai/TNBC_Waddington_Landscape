@@ -1,0 +1,28 @@
+================================================================================
+X6 — METABRIC EXTERNAL VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-09 10:51:47
+METABRIC samples: 320
+TCGA samples: 190
+
+--------------------------------------------------------------------------------
+STRATIFICATION COMPARISON
+--------------------------------------------------------------------------------
+| Strata | TCGA | METABRIC |
+|--------|------|----------|
+| Stable_Early | 50.0% | 8.8% |
+| Unstable_Early | 0.0% | 0.0% |
+| Stable_Late | 0.0% | 0.0% |
+| Unstable_Late | 50.0% | 91.2% |
+
+--------------------------------------------------------------------------------
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] METABRIC data loaded
+[OK] METABRIC projected onto TCGA landscape
+[OK] METABRIC stratified using TCGA thresholds
+[OK] Visualizations generated
+[WARN] Simplified projection used (needs GSVA for publication)
+
+RECOMMENDATION: Implement GSVA with Hallmark gene sets for publication

@@ -1,0 +1,61 @@
+[2026-08-09 09:02:21] ================================================================================
+[2026-08-09 09:02:21] X1 — ENERGY LANDSCAPE (CONTINUOUS) - FIXED
+[2026-08-09 09:02:21] ================================================================================
+[2026-08-09 09:02:21] 
+[1] Loading data...
+[2026-08-09 09:02:21]     Loaded UMAP coordinates: (190, 3)
+[2026-08-09 09:02:21]     Loaded density: 190 samples
+[2026-08-09 09:02:21]     Loaded integrated matrix: (190, 336)
+[2026-08-09 09:02:21] 
+[2] Computing entropy from pathway scores...
+[2026-08-09 09:02:21]     Entropy range: 5.5430 - 5.7808
+[2026-08-09 09:02:21]     Normalized entropy range: 0.0000 - 1.0000
+[2026-08-09 09:02:21] 
+[3] Computing energy for different alpha values...
+[2026-08-09 09:02:21]     Alpha=0.5: energy range 2.2537 - 4.1030, mean=3.1227
+[2026-08-09 09:02:21]     Alpha=1.0: energy range 2.4721 - 4.5862, mean=3.4889
+[2026-08-09 09:02:21]     Alpha=2.0: energy range 2.4721 - 5.5525, mean=4.2214
+[2026-08-09 09:02:21] 
+[4] Creating energy per sample dataframe...
+[2026-08-09 09:02:21]     Saved energy per sample: Tables/X1_energy_per_sample.csv
+[2026-08-09 09:02:21] 
+[5] Building energy surface...
+[2026-08-09 09:02:21]     Saved energy surface: Tables/X1_energy_surface.csv
+[2026-08-09 09:02:21] 
+[6] Identifying saddle points on energy surface...
+[2026-08-09 09:02:21]     Found 802 saddle points
+[2026-08-09 09:02:21]     Saved saddle points: Tables/X1_saddle_points.csv
+[2026-08-09 09:02:21] 
+[7] Alpha sensitivity analysis...
+[2026-08-09 09:02:21]     Saved alpha sensitivity: Tables/X1_alpha_sensitivity.csv
+[2026-08-09 09:02:21]     Correlation alpha=0.5 vs alpha=1.0: 0.9811
+[2026-08-09 09:02:21]     Correlation alpha=0.5 vs alpha=2.0: 0.8740
+[2026-08-09 09:02:21]     Correlation alpha=1.0 vs alpha=2.0: 0.9514
+[2026-08-09 09:02:21] 
+[8] Generating visualizations...
+[2026-08-09 09:02:23]     Saved 3D energy landscape: Figures/X1_energy_landscape_3d.png
+[2026-08-09 09:02:25]     Saved 2D contour: Figures/X1_energy_landscape_2d_contour.png
+[2026-08-09 09:02:27]     Saved energy vs density: Figures/X1_energy_vs_density.png
+[2026-08-09 09:02:28]     Saved alpha sensitivity: Figures/X1_alpha_sensitivity.png
+[2026-08-09 09:02:28] 
+[9] Generating validation report...
+[2026-08-09 09:02:28]     Saved validation report: X1_validation_report.txt
+[2026-08-09 09:02:28] 
+================================================================================
+[2026-08-09 09:02:28] X1 — ENERGY LANDSCAPE COMPLETE
+[2026-08-09 09:02:28] ================================================================================
+[2026-08-09 09:02:28] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Rebuild_v2_Continuous/X1_EnergyLandscape/Results
+[2026-08-09 09:02:28] 
+Files generated:
+[2026-08-09 09:02:28]   - Tables/X1_energy_per_sample.csv
+[2026-08-09 09:02:28]   - Tables/X1_energy_surface.csv
+[2026-08-09 09:02:28]   - Tables/X1_saddle_points.csv
+[2026-08-09 09:02:28]   - Tables/X1_alpha_sensitivity.csv
+[2026-08-09 09:02:28]   - Figures/X1_energy_landscape_3d.png
+[2026-08-09 09:02:28]   - Figures/X1_energy_landscape_2d_contour.png
+[2026-08-09 09:02:28]   - Figures/X1_energy_vs_density.png
+[2026-08-09 09:02:28]   - Figures/X1_alpha_sensitivity.png
+[2026-08-09 09:02:28]   - X1_validation_report.txt
+[2026-08-09 09:02:28] 
+================================================================================

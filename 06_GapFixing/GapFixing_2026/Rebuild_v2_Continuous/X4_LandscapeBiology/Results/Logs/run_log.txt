@@ -1,0 +1,58 @@
+[2026-08-09 10:19:59] ================================================================================
+[2026-08-09 10:19:59] X4 — LANDSCAPE BIOLOGY (REBUILD) - FIXED
+[2026-08-09 10:19:59] ================================================================================
+[2026-08-09 10:19:59] 
+[1] Loading data...
+[2026-08-09 10:19:59]     Loaded UMAP coordinates: (190, 3)
+[2026-08-09 10:19:59]     Loaded density: 190 samples
+[2026-08-09 10:19:59]     Loaded energy: 190 samples
+[2026-08-09 10:19:59]     Loaded pseudotime: 190 samples
+[2026-08-09 10:19:59]     Loaded integrated matrix: (190, 336)
+[2026-08-09 10:19:59]     Loaded density peaks: 2 peaks
+[2026-08-09 10:19:59] 
+[2] Defining TNBC marker genes...
+[2026-08-09 10:19:59]     Total unique marker genes: 38
+[2026-08-09 10:19:59]     Available markers: 3
+[2026-08-09 10:19:59]     Missing markers: ['FOXA1', 'GATA3', 'KRT8', 'MYCL', 'KRT17', 'HIF1A', 'BCL2A1', 'CCNB1', 'SNAI1', 'CDKN1A']...
+[2026-08-09 10:19:59]     Marker expression matrix: (190, 3)
+[2026-08-09 10:19:59] 
+[3] Dividing landscape into regions based on density...
+[2026-08-09 10:19:59]     Created 4 regions based on distance from density peak
+[2026-08-09 10:19:59]     Region 1: 49 samples (25.8%)
+[2026-08-09 10:19:59]     Region 2: 47 samples (24.7%)
+[2026-08-09 10:19:59]     Region 3: 47 samples (24.7%)
+[2026-08-09 10:19:59]     Region 4: 47 samples (24.7%)
+[2026-08-09 10:19:59]     Saved region assignment: Tables/X4_region_assignment.csv
+[2026-08-09 10:19:59] 
+[4] Computing region biological signatures...
+[2026-08-09 10:19:59]     Saved region biology: Tables/X4_region_biology.csv
+[2026-08-09 10:19:59] 
+[5] Computing continuous gradients of markers...
+[2026-08-09 10:19:59]     Saved gradient analysis: Tables/X4_gradient_analysis.csv
+[2026-08-09 10:19:59] 
+[6] Generating visualizations...
+[2026-08-09 10:20:01]     Saved region landscape: Figures/X4_region_landscape.png
+[2026-08-09 10:20:04]     Saved marker map: Figures/X4_landscape_marker_map.png
+[2026-08-09 10:20:05]     Saved region heatmap: Figures/X4_pathway_heatmap.png
+[2026-08-09 10:20:07]     Saved biomarker landscape: Figures/X4_biomarker_landscape.png
+[2026-08-09 10:20:07] 
+[7] Generating validation report...
+[2026-08-09 10:20:07]     Saved validation report: X4_validation_report.txt
+[2026-08-09 10:20:07] 
+================================================================================
+[2026-08-09 10:20:07] X4 — LANDSCAPE BIOLOGY COMPLETE
+[2026-08-09 10:20:07] ================================================================================
+[2026-08-09 10:20:07] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Rebuild_v2_Continuous/X4_LandscapeBiology/Results
+[2026-08-09 10:20:07] 
+Files generated:
+[2026-08-09 10:20:07]   - Tables/X4_region_biology.csv
+[2026-08-09 10:20:07]   - Tables/X4_region_assignment.csv
+[2026-08-09 10:20:07]   - Tables/X4_gradient_analysis.csv
+[2026-08-09 10:20:07]   - Figures/X4_region_landscape.png
+[2026-08-09 10:20:07]   - Figures/X4_landscape_marker_map.png
+[2026-08-09 10:20:07]   - Figures/X4_pathway_heatmap.png
+[2026-08-09 10:20:07]   - Figures/X4_biomarker_landscape.png
+[2026-08-09 10:20:07]   - X4_validation_report.txt
+[2026-08-09 10:20:07] 
+================================================================================

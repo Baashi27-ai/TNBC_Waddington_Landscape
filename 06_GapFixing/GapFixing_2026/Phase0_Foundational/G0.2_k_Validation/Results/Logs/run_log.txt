@@ -1,0 +1,76 @@
+[2026-08-08 20:33:36] ================================================================================
+[2026-08-08 20:33:37] G0.2 — k VALIDATION
+[2026-08-08 20:33:37] ================================================================================
+[2026-08-08 20:33:37] 
+[1] Loading data from: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Phase0_Foundational/G0.1_UMAP_Stability/Results/Embeddings_All\umap_run_01_seed_0.csv
+[2026-08-08 20:33:37]     Loaded 190 samples x 3 dimensions
+[2026-08-08 20:33:37] 
+[2] Computing elbow curve (inertia)...
+[2026-08-08 20:33:39]     k= 2: inertia=354, silhouette=0.3889
+[2026-08-08 20:33:39]     k= 3: inertia=248, silhouette=0.3738
+[2026-08-08 20:33:39]     k= 4: inertia=197, silhouette=0.3658
+[2026-08-08 20:33:39]     k= 5: inertia=148, silhouette=0.4036
+[2026-08-08 20:33:39]     k= 6: inertia=119, silhouette=0.4052
+[2026-08-08 20:33:39]     k= 7: inertia=102, silhouette=0.4006
+[2026-08-08 20:33:39]     k= 8: inertia=88, silhouette=0.4054
+[2026-08-08 20:33:39]     k= 9: inertia=80, silhouette=0.3927
+[2026-08-08 20:33:39]     k=10: inertia=73, silhouette=0.3857
+[2026-08-08 20:33:39]     k=11: inertia=67, silhouette=0.3864
+[2026-08-08 20:33:39]     k=12: inertia=62, silhouette=0.3730
+[2026-08-08 20:33:40]     k=13: inertia=58, silhouette=0.3705
+[2026-08-08 20:33:40]     k=14: inertia=53, silhouette=0.3795
+[2026-08-08 20:33:40]     k=15: inertia=49, silhouette=0.3882
+[2026-08-08 20:33:40] 
+[3] Computing Gap Statistic...
+[2026-08-08 20:34:11]     Gap optimal k: 2
+[2026-08-08 20:34:11] 
+[4] Computing bootstrap stability...
+[2026-08-08 20:34:16]     k= 2: stability=210.6185 +/- 1.1263
+[2026-08-08 20:34:22]     k= 3: stability=212.9056 +/- 1.0887
+[2026-08-08 20:34:28]     k= 4: stability=216.0332 +/- 2.1231
+[2026-08-08 20:34:35]     k= 5: stability=215.1524 +/- 1.3706
+[2026-08-08 20:34:42]     k= 6: stability=210.1325 +/- 0.9235
+[2026-08-08 20:34:49]     k= 7: stability=213.3949 +/- 1.4479
+[2026-08-08 20:34:57]     k= 8: stability=214.0524 +/- 1.1708
+[2026-08-08 20:35:05]     k= 9: stability=209.8148 +/- 1.1249
+[2026-08-08 20:35:13]     k=10: stability=210.0394 +/- 1.2653
+[2026-08-08 20:35:22]     k=11: stability=212.5370 +/- 1.5874
+[2026-08-08 20:35:31]     k=12: stability=210.7621 +/- 1.6320
+[2026-08-08 20:35:41]     k=13: stability=210.1226 +/- 1.6706
+[2026-08-08 20:35:51]     k=14: stability=208.7712 +/- 1.2729
+[2026-08-08 20:36:02]     k=15: stability=208.3481 +/- 1.4571
+[2026-08-08 20:36:02] 
+[5] Determining optimal k...
+[2026-08-08 20:36:02] 
+    Optimal k by Elbow:        5
+[2026-08-08 20:36:02]     Optimal k by Silhouette:   8
+[2026-08-08 20:36:02]     Optimal k by Gap Statistic: 2
+[2026-08-08 20:36:02]     Optimal k by Bootstrap:    2
+[2026-08-08 20:36:02] 
+    CONSENSUS optimal k: 2
+[2026-08-08 20:36:02] 
+[6] Saving results...
+[2026-08-08 20:36:02]     Saved summary to Tables/k_validation_summary.csv
+[2026-08-08 20:36:02]     Saved optimal k summary to Tables/optimal_k_summary.csv
+[2026-08-08 20:36:02] 
+[7] Generating figures...
+[2026-08-08 20:36:04]     Saved combined figure to Figures/k_validation_combined.png
+[2026-08-08 20:36:04] 
+[8] Generating report...
+[2026-08-08 20:36:04]     Saved report to k_validation_report.txt
+[2026-08-08 20:36:04] 
+================================================================================
+[2026-08-08 20:36:04] G0.2 — k VALIDATION COMPLETE
+[2026-08-08 20:36:04] ================================================================================
+[2026-08-08 20:36:04] 
+CONSENSUS OPTIMAL k: 2
+[2026-08-08 20:36:04] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Phase0_Foundational/G0.2_k_Validation/Results
+[2026-08-08 20:36:04] 
+Files generated:
+[2026-08-08 20:36:04]   - Tables/k_validation_summary.csv
+[2026-08-08 20:36:04]   - Tables/optimal_k_summary.csv
+[2026-08-08 20:36:04]   - Figures/k_validation_combined.png
+[2026-08-08 20:36:04]   - k_validation_report.txt
+[2026-08-08 20:36:04] 
+================================================================================

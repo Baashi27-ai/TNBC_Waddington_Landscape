@@ -1,0 +1,51 @@
+[2026-08-09 10:09:03] ================================================================================
+[2026-08-09 10:09:03] X3 — DRUG FORCES (CONTINUOUS — REBUILD) - FINAL
+[2026-08-09 10:09:03] ================================================================================
+[2026-08-09 10:09:03] 
+[1] Loading landscape data...
+[2026-08-09 10:09:03]     Loaded UMAP coordinates: (190, 3)
+[2026-08-09 10:09:03]     Energy surface grid: 50x50 (2500 points)
+[2026-08-09 10:09:03] 
+[2] Loading drug force data...
+[2026-08-09 10:09:03]     Loaded existing force vectors: (519, 10)
+[2026-08-09 10:09:03]     Columns: ['drug_name', 'force_mag', 'hits', 'vec_x', 'vec_y', 'vec_z', 'compound_id', 'compound_name', 'moa', 'target']
+[2026-08-09 10:09:03]     Total drugs: 519
+[2026-08-09 10:09:03]     Mean force magnitude: 0.1248
+[2026-08-09 10:09:03]     Max force magnitude: 0.2828
+[2026-08-09 10:09:03]     Min force magnitude: 0.0823
+[2026-08-09 10:09:03]     Saved drug force vectors: Tables/X3_drug_force_vectors.csv
+[2026-08-09 10:09:03] 
+[3] Top 10 drugs by force magnitude:
+[2026-08-09 10:09:03]      1. BRD-K79259477-001-04-9::2.5::HTS         mag=0.2828 | unknown | unknown
+[2026-08-09 10:09:03]      2. BRD-K03243820-001-23-8::2.37::HTS        mag=0.2415 | unknown | unknown
+[2026-08-09 10:09:03]      3. BRD-K44876623-001-03-7::2.5::HTS         mag=0.2341 | unknown | unknown
+[2026-08-09 10:09:03]      4. BRD-K68346641-001-02-2::2.5::HTS         mag=0.2210 | unknown | unknown
+[2026-08-09 10:09:03]      5. BRD-K03765900-001-01-9::2.499986292::MTS mag=0.2182 | unknown | unknown
+[2026-08-09 10:09:03]      6. BRD-K33622447-066-01-9::2.5::HTS         mag=0.2145 | unknown | unknown
+[2026-08-09 10:09:03]      7. BRD-K29968218-001-03-2::2.5::HTS         mag=0.2113 | unknown | unknown
+[2026-08-09 10:09:03]      8. BRD-A29731977-001-04-5::2.5::HTS         mag=0.2081 | unknown | unknown
+[2026-08-09 10:09:03]      9. BRD-K56334280-001-05-1::2.5::HTS         mag=0.2072 | unknown | unknown
+[2026-08-09 10:09:03]     10. BRD-K83003151-057-02-4::2.35::HTS        mag=0.2048 | unknown | unknown
+[2026-08-09 10:09:03] 
+[4] Generating visualizations...
+[2026-08-09 10:09:05]     Saved drug landscape visualization: Figures/X3_drug_landscape_visualization.png
+[2026-08-09 10:09:06]     Saved force distribution: Figures/X3_drug_force_distribution.png
+[2026-08-09 10:09:08]     Saved top drugs: Figures/X3_drug_force_top20.png
+[2026-08-09 10:09:08] 
+[5] Generating validation report...
+[2026-08-09 10:09:08]     Saved validation report: X3_validation_report.txt
+[2026-08-09 10:09:08] 
+================================================================================
+[2026-08-09 10:09:08] X3 — DRUG FORCES COMPLETE
+[2026-08-09 10:09:08] ================================================================================
+[2026-08-09 10:09:08] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Rebuild_v2_Continuous/X3_DrugForces/Results
+[2026-08-09 10:09:08] 
+Files generated:
+[2026-08-09 10:09:08]   - Tables/X3_drug_force_vectors.csv
+[2026-08-09 10:09:08]   - Figures/X3_drug_landscape_visualization.png
+[2026-08-09 10:09:08]   - Figures/X3_drug_force_distribution.png
+[2026-08-09 10:09:08]   - Figures/X3_drug_force_top20.png
+[2026-08-09 10:09:08]   - X3_validation_report.txt
+[2026-08-09 10:09:08] 
+================================================================================

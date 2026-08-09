@@ -1,0 +1,36 @@
+﻿# Data files (too large for GitHub)
+*.csv
+*.tsv
+*.rds
+*.pkl
+*.h5
+*.parquet
+*.xlsx
+
+# Large results
+*.png
+*.jpg
+*.tiff
+*.pdf
+*.html
+
+# Temporary files
+*.tmp
+*.log
+*.pyc
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user
+.DS_Store
+
+# Environment
+.env
+venv/
+env/
+.Renviron
+renv/
+
+# OS files
+Thumbs.db
+desktop.ini

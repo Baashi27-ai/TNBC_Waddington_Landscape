@@ -1,0 +1,53 @@
+================================================================================
+X4 — LANDSCAPE BIOLOGY VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-09 10:20:07
+Samples: 190
+Regions: 4
+Marker genes: 3
+
+--------------------------------------------------------------------------------
+REGION SUMMARY
+--------------------------------------------------------------------------------
+Region_1: 49 samples (25.8%)
+  Mean density: 0.0639
+  Mean energy: 3.4977
+  Mean pseudotime: 0.5075
+  Top markers: EGFR(0.31), MYC(0.03), TP53(-0.04)
+
+Region_2: 47 samples (24.7%)
+  Mean density: 0.0612
+  Mean energy: 3.5751
+  Mean pseudotime: 0.5549
+  Top markers: MYC(0.06), TP53(-0.07), EGFR(-0.13)
+
+Region_3: 47 samples (24.7%)
+  Mean density: 0.0626
+  Mean energy: 3.5719
+  Mean pseudotime: 0.5580
+  Top markers: EGFR(0.07), TP53(0.01), MYC(-0.00)
+
+Region_4: 47 samples (24.7%)
+  Mean density: 0.0843
+  Mean energy: 3.3107
+  Mean pseudotime: 0.3686
+  Top markers: MYC(0.13), TP53(-0.15), EGFR(-0.26)
+
+--------------------------------------------------------------------------------
+TOP GRADIENTS (by pseudotime correlation)
+--------------------------------------------------------------------------------
+EGFR            corr_pseudotime=0.062, p=0.3934
+MYC             corr_pseudotime=0.001, p=0.9911
+TP53            corr_pseudotime=-0.000, p=0.9985
+
+--------------------------------------------------------------------------------
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] Regions defined based on density
+[OK] Region biological signatures computed
+[OK] Continuous gradients analyzed
+[OK] Marker expression mapped on landscape
+[OK] Visualizations generated
+
+RECOMMENDATION: Proceed to X5 (Reprogramming)

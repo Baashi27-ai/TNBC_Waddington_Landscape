@@ -1,0 +1,113 @@
+[2026-08-08 19:49:35] ================================================================================
+[2026-08-08 19:49:35] G0.1 -- UMAP STABILITY VALIDATION
+[2026-08-08 19:49:35] ================================================================================
+[2026-08-08 19:49:35] Input file: D:/Baashi/TNBC_project\results/HANDOFF_FINAL/integration/integrated_features_raw.tsv
+[2026-08-08 19:49:35] Output dir: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Phase0_Foundational/G0.1_UMAP_Stability/Results
+[2026-08-08 19:49:35] Number of UMAP runs: 50
+[2026-08-08 19:49:35] Number of clusters (k): 6
+[2026-08-08 19:49:35] ARI threshold for stability: 0.85
+[2026-08-08 19:49:35] 
+[1] Loading integrated matrix...
+[2026-08-08 19:49:35]     Loaded 190 samples x 336 features (TSV format)
+[2026-08-08 19:49:35]     Samples: 190
+[2026-08-08 19:49:35]     Features: 336
+[2026-08-08 19:49:35]     Data shape: (190, 336)
+[2026-08-08 19:49:35] 
+[2] Running UMAP with different random seeds...
+[2026-08-08 19:50:04]     Seed   0 (1/50)... OK
+[2026-08-08 19:50:05]     Seed   1 (2/50)... OK
+[2026-08-08 19:50:05]     Seed   2 (3/50)... OK
+[2026-08-08 19:50:06]     Seed   3 (4/50)... OK
+[2026-08-08 19:50:06]     Seed   4 (5/50)... OK
+[2026-08-08 19:50:07]     Seed   5 (6/50)... OK
+[2026-08-08 19:50:07]     Seed   6 (7/50)... OK
+[2026-08-08 19:50:08]     Seed   7 (8/50)... OK
+[2026-08-08 19:50:08]     Seed   8 (9/50)... OK
+[2026-08-08 19:50:09]     Seed   9 (10/50)... OK
+[2026-08-08 19:50:09]     Seed  10 (11/50)... OK
+[2026-08-08 19:50:10]     Seed  11 (12/50)... OK
+[2026-08-08 19:50:10]     Seed  12 (13/50)... OK
+[2026-08-08 19:50:11]     Seed  13 (14/50)... OK
+[2026-08-08 19:50:11]     Seed  14 (15/50)... OK
+[2026-08-08 19:50:12]     Seed  15 (16/50)... OK
+[2026-08-08 19:50:13]     Seed  16 (17/50)... OK
+[2026-08-08 19:50:13]     Seed  17 (18/50)... OK
+[2026-08-08 19:50:14]     Seed  18 (19/50)... OK
+[2026-08-08 19:50:14]     Seed  19 (20/50)... OK
+[2026-08-08 19:50:15]     Seed  20 (21/50)... OK
+[2026-08-08 19:50:15]     Seed  21 (22/50)... OK
+[2026-08-08 19:50:15]     Seed  22 (23/50)... OK
+[2026-08-08 19:50:16]     Seed  23 (24/50)... OK
+[2026-08-08 19:50:16]     Seed  24 (25/50)... OK
+[2026-08-08 19:50:17]     Seed  25 (26/50)... OK
+[2026-08-08 19:50:17]     Seed  26 (27/50)... OK
+[2026-08-08 19:50:18]     Seed  27 (28/50)... OK
+[2026-08-08 19:50:18]     Seed  28 (29/50)... OK
+[2026-08-08 19:50:19]     Seed  29 (30/50)... OK
+[2026-08-08 19:50:19]     Seed  30 (31/50)... OK
+[2026-08-08 19:50:20]     Seed  31 (32/50)... OK
+[2026-08-08 19:50:20]     Seed  32 (33/50)... OK
+[2026-08-08 19:50:21]     Seed  33 (34/50)... OK
+[2026-08-08 19:50:21]     Seed  34 (35/50)... OK
+[2026-08-08 19:50:22]     Seed  35 (36/50)... OK
+[2026-08-08 19:50:22]     Seed  36 (37/50)... OK
+[2026-08-08 19:50:23]     Seed  37 (38/50)... OK
+[2026-08-08 19:50:23]     Seed  38 (39/50)... OK
+[2026-08-08 19:50:24]     Seed  39 (40/50)... OK
+[2026-08-08 19:50:24]     Seed  40 (41/50)... OK
+[2026-08-08 19:50:25]     Seed  41 (42/50)... OK
+[2026-08-08 19:50:25]     Seed  42 (43/50)... OK
+[2026-08-08 19:50:26]     Seed  43 (44/50)... OK
+[2026-08-08 19:50:26]     Seed  44 (45/50)... OK
+[2026-08-08 19:50:27]     Seed  45 (46/50)... OK
+[2026-08-08 19:50:27]     Seed  46 (47/50)... OK
+[2026-08-08 19:50:28]     Seed  47 (48/50)... OK
+[2026-08-08 19:50:28]     Seed  48 (49/50)... OK
+[2026-08-08 19:50:29]     Seed  49 (50/50)... OK
+[2026-08-08 19:50:29] 
+    Completed 50/50 successful runs
+[2026-08-08 19:50:29] 
+[3] Computing Adjusted Rand Index (ARI) matrix...
+[2026-08-08 19:50:33] 
+[4] Computing summary statistics...
+[2026-08-08 19:50:33] 
+    ARI Summary (across 1225 pairs):
+[2026-08-08 19:50:33]     Mean ARI:     0.8099
+[2026-08-08 19:50:33]     Std ARI:      0.0661
+[2026-08-08 19:50:33]     Median ARI:   0.8175
+[2026-08-08 19:50:33]     Min ARI:      0.5578
+[2026-08-08 19:50:33]     Max ARI:      0.9741
+[2026-08-08 19:50:33] 
+    Stability Verdict: [WARN] MODERATELY STABLE -- Proceed with caution
+[2026-08-08 19:50:33] 
+[5] Saving results...
+[2026-08-08 19:50:33]     ARI matrix saved: Tables/ari_matrix.csv
+[2026-08-08 19:50:33]     Summary saved: Tables/ari_summary.csv
+[2026-08-08 19:50:33]     Stability report saved: stability_report.txt
+[2026-08-08 19:50:33] 
+[6] Generating figures...
+[2026-08-08 19:50:36]     ARI heatmap saved: Figures/ari_heatmap.png
+[2026-08-08 19:50:37]     ARI histogram saved: Figures/ari_histogram.png
+[2026-08-08 19:50:38]     UMAP comparison saved: Figures/umap_comparison.png
+[2026-08-08 19:50:38] 
+[7] Saving embeddings (selected runs)...
+[2026-08-08 19:50:38]     Saved 5 embedding files
+[2026-08-08 19:50:38] 
+================================================================================
+[2026-08-08 19:50:38] G0.1 -- UMAP STABILITY COMPLETE
+[2026-08-08 19:50:38] ================================================================================
+[2026-08-08 19:50:38] 
+FINAL VERDICT: [WARN] MODERATELY STABLE -- Proceed with caution
+[2026-08-08 19:50:38] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Phase0_Foundational/G0.1_UMAP_Stability/Results
+[2026-08-08 19:50:38] 
+Files generated:
+[2026-08-08 19:50:38]   - Tables/ari_matrix.csv
+[2026-08-08 19:50:38]   - Tables/ari_summary.csv
+[2026-08-08 19:50:38]   - stability_report.txt
+[2026-08-08 19:50:38]   - Figures/ari_heatmap.png
+[2026-08-08 19:50:38]   - Figures/ari_histogram.png
+[2026-08-08 19:50:38]   - Figures/umap_comparison.png
+[2026-08-08 19:50:38]   - Embeddings/umap_run_*.csv
+[2026-08-08 19:50:38] 
+================================================================================

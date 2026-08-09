@@ -1,0 +1,53 @@
+[2026-08-09 08:48:08] ================================================================================
+[2026-08-09 08:48:08] X0 — STATE-SPACE CONSTRUCTION (CONTINUOUS)
+[2026-08-09 08:48:08] ================================================================================
+[2026-08-09 08:48:08] 
+[1] Loading integrated matrix from: D:/Baashi/TNBC_project\results/HANDOFF_FINAL/integration/integrated_features_raw.tsv
+[2026-08-09 08:48:08]     Loaded 190 samples x 336 features
+[2026-08-09 08:48:08] 
+[2] Computing UMAP embedding...
+[2026-08-09 08:48:33]     Saved UMAP coordinates: Tables/X0_umap_coordinates.csv
+[2026-08-09 08:48:33]     UMAP shape: (190, 3)
+[2026-08-09 08:48:33] 
+[3] Computing density using Kernel Density Estimation...
+[2026-08-09 08:48:33]     Optimal bandwidth: 0.2395
+[2026-08-09 08:48:33]     Saved density map: Tables/X0_density_map.csv
+[2026-08-09 08:48:33]     Density range: 0.0260 - 0.1519
+[2026-08-09 08:48:33] 
+[4] Identifying 2 density peaks...
+[2026-08-09 08:48:33]     Saved density peaks: Tables/X0_density_peaks.csv
+[2026-08-09 08:48:33]     Peak 1: (6.945, 7.872, 5.342) density=0.1271
+[2026-08-09 08:48:33]     Peak 2: (7.168, 4.900, 4.332) density=0.0000
+[2026-08-09 08:48:33] 
+[5] Computing soft assignments to density peaks...
+[2026-08-09 08:48:33]     Saved soft assignments: Tables/X0_soft_assignments.csv
+[2026-08-09 08:48:33] 
+    Assignment summary:
+[2026-08-09 08:48:33]     Peak 1: 186 samples (97.9%)
+[2026-08-09 08:48:33]     Peak 2: 4 samples (2.1%)
+[2026-08-09 08:48:33] 
+[6] Generating visualizations...
+[2026-08-09 08:48:35]     Saved 3D landscape: Figures/X0_landscape_geometry.png
+[2026-08-09 08:48:37]     Saved 2D contour: Figures/X0_landscape_2d_contour.png
+[2026-08-09 08:48:39]     Saved interactive plot: Figures/X0_landscape_interactive.html
+[2026-08-09 08:48:39] 
+[7] Generating validation report...
+[2026-08-09 08:48:39]     Saved validation report: X0_validation_report.txt
+[2026-08-09 08:48:39] 
+================================================================================
+[2026-08-09 08:48:39] X0 — STATE-SPACE CONSTRUCTION COMPLETE
+[2026-08-09 08:48:39] ================================================================================
+[2026-08-09 08:48:39] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Rebuild_v2_Continuous/X0_StateSpace/Results
+[2026-08-09 08:48:39] 
+Files generated:
+[2026-08-09 08:48:39]   - Tables/X0_umap_coordinates.csv
+[2026-08-09 08:48:39]   - Tables/X0_density_map.csv
+[2026-08-09 08:48:39]   - Tables/X0_density_peaks.csv
+[2026-08-09 08:48:39]   - Tables/X0_soft_assignments.csv
+[2026-08-09 08:48:39]   - Figures/X0_landscape_geometry.png
+[2026-08-09 08:48:39]   - Figures/X0_landscape_2d_contour.png
+[2026-08-09 08:48:39]   - Figures/X0_landscape_interactive.html
+[2026-08-09 08:48:39]   - X0_validation_report.txt
+[2026-08-09 08:48:39] 
+================================================================================

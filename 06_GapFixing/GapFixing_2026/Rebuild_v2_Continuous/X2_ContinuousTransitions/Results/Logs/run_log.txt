@@ -1,0 +1,55 @@
+[2026-08-09 09:22:47] ================================================================================
+[2026-08-09 09:22:47] X2 — CONTINUOUS TRANSITIONS (DYNAMICS) - FIXED
+[2026-08-09 09:22:47] ================================================================================
+[2026-08-09 09:22:47] 
+[1] Loading data...
+[2026-08-09 09:22:47]     Loaded UMAP coordinates: (190, 3)
+[2026-08-09 09:22:48]     Loaded energy: 190 samples
+[2026-08-09 09:22:48]     Loaded 2 density peaks
+[2026-08-09 09:22:48]     Loaded density: 190 samples
+[2026-08-09 09:22:48] 
+[2] Building energy gradient...
+[2026-08-09 09:22:48]     Energy grid shape: (100, 100)
+[2026-08-09 09:22:48] 
+[3] Computing movement vectors for each tumor...
+[2026-08-09 09:22:48]     Saved movement vectors: Tables/X2_movement_vectors.csv
+[2026-08-09 09:22:48]     Mean movement magnitude: 0.1408
+[2026-08-09 09:22:48] 
+[4] Generating flow lines...
+[2026-08-09 09:22:52]     Generated 237 flow lines
+[2026-08-09 09:22:53]     Saved flow lines: Tables/X2_flow_lines.csv
+[2026-08-09 09:22:53] 
+[5] Computing transition probabilities...
+[2026-08-09 09:29:36]     Saved transition probabilities: Tables/X2_transition_probabilities.csv
+[2026-08-09 09:29:36] 
+[6] Computing pseudotime from energy gradient...
+[2026-08-09 09:29:36]     Saved pseudotime: Tables/X2_pseudotime.csv
+[2026-08-09 09:29:36]     Pseudotime range: 0.0000 - 0.9947
+[2026-08-09 09:29:36] 
+[7] Generating visualizations...
+[2026-08-09 09:29:38]     Saved landscape flow: Figures/X2_landscape_flow.png
+[2026-08-09 09:29:39]     Saved pseudotime landscape: Figures/X2_pseudotime_landscape.png
+[2026-08-09 09:29:41]     Saved flow vectors: Figures/X2_flow_vectors.png
+[2026-08-09 09:29:43]     Saved transition heatmap: Figures/X2_transition_heatmap.png
+[2026-08-09 09:29:43] 
+[8] Generating validation report...
+[2026-08-09 09:29:43]     Saved validation report: X2_validation_report.txt
+[2026-08-09 09:29:43] 
+================================================================================
+[2026-08-09 09:29:43] X2 — CONTINUOUS TRANSITIONS COMPLETE
+[2026-08-09 09:29:43] ================================================================================
+[2026-08-09 09:29:43] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Rebuild_v2_Continuous/X2_ContinuousTransitions/Results
+[2026-08-09 09:29:43] 
+Files generated:
+[2026-08-09 09:29:43]   - Tables/X2_movement_vectors.csv
+[2026-08-09 09:29:43]   - Tables/X2_flow_lines.csv
+[2026-08-09 09:29:43]   - Tables/X2_transition_probabilities.csv
+[2026-08-09 09:29:43]   - Tables/X2_pseudotime.csv
+[2026-08-09 09:29:43]   - Figures/X2_landscape_flow.png
+[2026-08-09 09:29:43]   - Figures/X2_pseudotime_landscape.png
+[2026-08-09 09:29:43]   - Figures/X2_flow_vectors.png
+[2026-08-09 09:29:43]   - Figures/X2_transition_heatmap.png
+[2026-08-09 09:29:43]   - X2_validation_report.txt
+[2026-08-09 09:29:43] 
+================================================================================

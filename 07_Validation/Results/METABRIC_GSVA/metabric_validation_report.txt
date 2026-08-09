@@ -1,0 +1,21 @@
+================================================================================
+X8 — METABRIC VALIDATION REPORT (Marker Gene Projection)
+================================================================================
+
+Date: 2026-08-09 11:25:33 
+METABRIC samples: 320 
+TCGA samples: 190 
+Projection method: Marker genes (EGFR, MYC, TP53)
+
+--------------------------------------------------------------------------------
+STRATIFICATION SUMMARY
+--------------------------------------------------------------------------------
+Unstable_Late  : 320 (100.0%)
+
+--------------------------------------------------------------------------------
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] METABRIC data loaded
+[OK] METABRIC projected using marker genes
+[OK] METABRIC stratified using TCGA thresholds
+[OK] Validation report generated

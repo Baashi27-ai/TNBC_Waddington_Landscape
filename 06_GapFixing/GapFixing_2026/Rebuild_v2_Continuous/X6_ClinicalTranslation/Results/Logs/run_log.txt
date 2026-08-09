@@ -1,0 +1,55 @@
+[2026-08-09 10:38:48] ================================================================================
+[2026-08-09 10:38:48] X6 — CLINICAL TRANSLATION (REBUILD) - FINAL
+[2026-08-09 10:38:48] ================================================================================
+[2026-08-09 10:38:48] 
+[1] Loading landscape data...
+[2026-08-09 10:38:48]     Loaded UMAP coordinates: (190, 3)
+[2026-08-09 10:38:48]     Loaded pseudotime: 190 samples
+[2026-08-09 10:38:48]     Loaded energy: 190 samples
+[2026-08-09 10:38:48]     Loaded region assignment: 190 samples
+[2026-08-09 10:38:48] 
+[2] Loading TCGA clinical data...
+[2026-08-09 10:38:48]     Loaded TCGA clinical: (2000, 8)
+[2026-08-09 10:38:48]     Columns: ['case_id', 'submitter_id', 'gender', 'age_at_diagnosis', 'tumor_stage', 'vital_status', 'days_to_death', 'days_to_last_follow_up']...
+[2026-08-09 10:38:48] 
+[3] Survival analysis by landscape position...
+[2026-08-09 10:38:48]     Saved survival by position: Tables/X6_survival_by_position.csv
+[2026-08-09 10:38:48] 
+[4] Creating clinical stratification...
+[2026-08-09 10:38:48]     Saved clinical stratification: Tables/X6_clinical_stratification.csv
+[2026-08-09 10:38:48] 
+    Stratification summary:
+[2026-08-09 10:38:48]     Stable_Early: 95 samples (50.0%)
+[2026-08-09 10:38:48]     Unstable_Early: 0 samples (0.0%)
+[2026-08-09 10:38:48]     Stable_Late: 0 samples (0.0%)
+[2026-08-09 10:38:48]     Unstable_Late: 95 samples (50.0%)
+[2026-08-09 10:38:48] 
+[5] Building biomarker panel for landscape position...
+[2026-08-09 10:38:48]     Saved biomarker panel: Tables/X6_biomarker_panel.csv
+[2026-08-09 10:38:48] 
+[6] Generating visualizations...
+[2026-08-09 10:38:50]     Saved landscape stratification: Figures/X6_landscape_stratification.png
+[2026-08-09 10:38:52]     Saved clinical correlations: Figures/X6_clinical_correlations.png
+[2026-08-09 10:38:52] 
+[7] Generating clinical trial design...
+[2026-08-09 10:38:52]     Saved clinical trial design: X6_clinical_trial_design.md
+[2026-08-09 10:38:52] 
+[8] Generating validation report...
+[2026-08-09 10:38:52]     Saved validation report: X6_validation_report.txt
+[2026-08-09 10:38:52] 
+================================================================================
+[2026-08-09 10:38:52] X6 — CLINICAL TRANSLATION COMPLETE
+[2026-08-09 10:38:52] ================================================================================
+[2026-08-09 10:38:52] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Rebuild_v2_Continuous/X6_ClinicalTranslation/Results
+[2026-08-09 10:38:52] 
+Files generated:
+[2026-08-09 10:38:52]   - Tables/X6_survival_by_position.csv
+[2026-08-09 10:38:52]   - Tables/X6_clinical_stratification.csv
+[2026-08-09 10:38:52]   - Tables/X6_biomarker_panel.csv
+[2026-08-09 10:38:52]   - Figures/X6_landscape_stratification.png
+[2026-08-09 10:38:52]   - Figures/X6_clinical_correlations.png
+[2026-08-09 10:38:52]   - X6_clinical_trial_design.md
+[2026-08-09 10:38:52]   - X6_validation_report.txt
+[2026-08-09 10:38:52] 
+================================================================================

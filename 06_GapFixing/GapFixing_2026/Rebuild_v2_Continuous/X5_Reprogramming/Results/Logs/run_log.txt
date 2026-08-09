@@ -1,0 +1,60 @@
+[2026-08-09 10:31:48] ================================================================================
+[2026-08-09 10:31:48] X5 — REPROGRAMMING (REBUILD) - FINAL v2
+[2026-08-09 10:31:48] ================================================================================
+[2026-08-09 10:31:48] 
+[1] Loading data...
+[2026-08-09 10:31:48]     Loaded UMAP coordinates: (190, 3)
+[2026-08-09 10:31:48]     Loaded energy: 190 samples
+[2026-08-09 10:31:48]     Loaded region assignment: 190 samples
+[2026-08-09 10:31:48]     Loaded drug force vectors: (519, 10)
+[2026-08-09 10:31:48]     Columns: ['drug_name', 'force_magnitude', 'force_x', 'force_y', 'force_z', 'compound_id', 'compound_name', 'moa', 'target', 'hits']
+[2026-08-09 10:31:48] 
+[2] Computing reprogramming effects per drug...
+[2026-08-09 10:31:52]     Saved reprogramming effects: Tables/X5_reprogramming_effects.csv
+[2026-08-09 10:31:52] 
+[3] Computing reprogramming scores...
+[2026-08-09 10:31:52]     Saved reprogramming scores: Tables/X5_reprogramming_scores.csv
+[2026-08-09 10:31:52] 
+[4] Top reprogramming drugs:
+[2026-08-09 10:31:52]      1. BRD-K79259477-001-04-9::2.5::HTS         score=1.0000, displacement=0.0737
+[2026-08-09 10:31:52]      3. BRD-K44876623-001-03-7::2.5::HTS         score=0.8110, displacement=0.0648
+[2026-08-09 10:31:52]     11. BRD-K13314656-001-01-0::2.5::HTS         score=0.6776, displacement=0.0601
+[2026-08-09 10:31:52]     16. BRD-K26862302-001-05-2::2.5::HTS         score=0.6737, displacement=0.0575
+[2026-08-09 10:31:52]      2. BRD-K03243820-001-23-8::2.37::HTS        score=0.6615, displacement=0.0688
+[2026-08-09 10:31:52]      4. BRD-K68346641-001-02-2::2.5::HTS         score=0.6528, displacement=0.0629
+[2026-08-09 10:31:52]     30. BRD-K19456237-001-27-6::2.5::HTS         score=0.6434, displacement=0.0539
+[2026-08-09 10:31:52]      7. BRD-K29968218-001-03-2::2.5::HTS         score=0.6216, displacement=0.0629
+[2026-08-09 10:31:52]     27. BRD-K05446112-001-01-8::2.5::HTS         score=0.5946, displacement=0.0528
+[2026-08-09 10:31:52]      9. BRD-K56334280-001-05-1::2.5::HTS         score=0.5869, displacement=0.0590
+[2026-08-09 10:31:52]     10. BRD-K83003151-057-02-4::2.35::HTS        score=0.5861, displacement=0.0609
+[2026-08-09 10:31:52]     28. BRD-K64538373-001-01-4::2.5::HTS         score=0.5477, displacement=0.0395
+[2026-08-09 10:31:52]      5. BRD-K03765900-001-01-9::2.499986292::MTS score=0.5405, displacement=0.0415
+[2026-08-09 10:31:52]     13. BRD-K28824103-001-02-8::2.5::HTS         score=0.5251, displacement=0.0570
+[2026-08-09 10:31:52]     12. BRD-K72167406-001-02-1::2.5::HTS         score=0.5096, displacement=0.0597
+[2026-08-09 10:31:52] 
+[5] Validating with known reprogrammers...
+[2026-08-09 10:31:52]     WARNING: No known reprogrammers found in drug list.
+[2026-08-09 10:31:52] 
+[6] Generating visualizations...
+[2026-08-09 10:31:54]     Saved reprogramming pathways: Figures/X5_reprogramming_pathways.png
+[2026-08-09 10:31:55]     Saved top reprogrammers: Figures/X5_top_reprogrammers.png
+[2026-08-09 10:31:57]     Saved reprogramming landscape: Figures/X5_reprogramming_landscape.png
+[2026-08-09 10:31:57] 
+[7] Generating validation report...
+[2026-08-09 10:31:57]     Saved validation report: X5_validation_report.txt
+[2026-08-09 10:31:57] 
+================================================================================
+[2026-08-09 10:31:57] X5 — REPROGRAMMING COMPLETE
+[2026-08-09 10:31:57] ================================================================================
+[2026-08-09 10:31:57] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Rebuild_v2_Continuous/X5_Reprogramming/Results
+[2026-08-09 10:31:57] 
+Files generated:
+[2026-08-09 10:31:57]   - Tables/X5_reprogramming_effects.csv
+[2026-08-09 10:31:57]   - Tables/X5_reprogramming_scores.csv
+[2026-08-09 10:31:57]   - Figures/X5_reprogramming_pathways.png
+[2026-08-09 10:31:57]   - Figures/X5_top_reprogrammers.png
+[2026-08-09 10:31:57]   - Figures/X5_reprogramming_landscape.png
+[2026-08-09 10:31:57]   - X5_validation_report.txt
+[2026-08-09 10:31:57] 
+================================================================================

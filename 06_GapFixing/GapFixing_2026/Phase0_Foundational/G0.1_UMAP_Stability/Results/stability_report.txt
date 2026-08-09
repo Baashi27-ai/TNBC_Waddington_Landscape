@@ -1,0 +1,32 @@
+================================================================================
+G0.1 -- UMAP STABILITY REPORT
+================================================================================
+
+Date: 2026-08-08 19:50:33
+Input: D:/Baashi/TNBC_project\results/HANDOFF_FINAL/integration/integrated_features_raw.tsv
+Samples: 190
+Features: 336
+UMAP parameters: n_neighbors=15, n_components=3, metric=cosine
+Number of UMAP runs: 50
+Successful runs: 50
+Number of clusters (k): 6
+
+--------------------------------------------------------------------------------
+ARI SUMMARY
+--------------------------------------------------------------------------------
+Mean ARI:     0.8099
+Std ARI:      0.0661
+Median ARI:   0.8175
+Min ARI:      0.5578
+Max ARI:      0.9741
+
+--------------------------------------------------------------------------------
+VERDICT: [WARN] MODERATELY STABLE -- Proceed with caution
+--------------------------------------------------------------------------------
+
+INTERPRETATION:
+  ARI > 0.90  -> Highly stable -- Proceed with confidence
+  ARI 0.85-0.90 -> Stable -- Proceed
+  ARI 0.75-0.85 -> Moderately stable -- Report variability
+  ARI 0.60-0.75 -> Unstable -- Investigate
+  ARI < 0.60  -> Highly unstable -- FATAL

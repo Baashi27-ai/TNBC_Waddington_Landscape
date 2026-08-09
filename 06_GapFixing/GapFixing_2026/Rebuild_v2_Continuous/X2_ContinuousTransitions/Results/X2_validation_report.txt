@@ -1,0 +1,35 @@
+================================================================================
+X2 — CONTINUOUS TRANSITIONS VALIDATION REPORT
+================================================================================
+
+Date: 2026-08-09 09:29:43
+Samples: 190
+Flow lines generated: 237
+Number of regions: 10
+
+--------------------------------------------------------------------------------
+MOVEMENT VECTORS SUMMARY
+--------------------------------------------------------------------------------
+Mean movement magnitude: 0.1408
+Std movement magnitude: 0.1027
+Min movement magnitude: 0.0034
+Max movement magnitude: 0.7641
+
+--------------------------------------------------------------------------------
+PSEUDOTIME SUMMARY
+--------------------------------------------------------------------------------
+Mean pseudotime: 0.4974
+Std pseudotime: 0.2887
+Min pseudotime: 0.0000
+Max pseudotime: 0.9947
+
+--------------------------------------------------------------------------------
+VALIDATION STATUS
+--------------------------------------------------------------------------------
+[OK] Movement vectors computed for 190 samples
+[OK] 237 flow lines generated
+[OK] Transition probabilities computed
+[OK] Pseudotime computed
+[OK] Visualizations generated
+
+RECOMMENDATION: Proceed to X3 (Drug Forces)

@@ -1,0 +1,54 @@
+[2026-08-09 10:51:42] ================================================================================
+[2026-08-09 10:51:42] X6 — METABRIC PATHWAY PROJECTION
+[2026-08-09 10:51:42] ================================================================================
+[2026-08-09 10:51:42] 
+[1] Loading TCGA landscape...
+[2026-08-09 10:51:42]     TCGA samples: 190
+[2026-08-09 10:51:42]     TCGA pathway features: 336
+[2026-08-09 10:51:42]     Pathway names (first 5): ['HALLMARK_ADIPOGENESIS', 'HALLMARK_ALLOGRAFT_REJECTION', 'HALLMARK_ANDROGEN_RESPONSE', 'HALLMARK_APICAL_JUNCTION', 'HALLMARK_BILE_ACID_METABOLISM']
+[2026-08-09 10:51:42]     TCGA UMAP coordinates: (190, 3)
+[2026-08-09 10:51:42] 
+[2] Loading METABRIC data...
+[2026-08-09 10:51:43]     Loaded METABRIC expression: (20385, 320)
+[2026-08-09 10:51:43]     METABRIC samples (columns): ['MB-0316', 'MB-0658', 'MB-0420', 'MB-0906', 'MB-0249']
+[2026-08-09 10:51:43]     METABRIC genes (rows): ['RERE', 'RNF165', 'PHF7', 'CIDEA', 'TENT2']
+[2026-08-09 10:51:43]     Transposed: (320, 20385)
+[2026-08-09 10:51:43] 
+[3] Computing pathway scores for METABRIC...
+[2026-08-09 10:51:43]     Using correlation-based projection...
+[2026-08-09 10:51:43]     PCA on TCGA pathways: (190, 50)
+[2026-08-09 10:51:43]     Using simplified projection based on TCGA distribution...
+[2026-08-09 10:51:43]     METABRIC samples: 320
+[2026-08-09 10:51:43]     NOTE: Simplified projection used. For publication, implement GSVA with Hallmark gene sets.
+[2026-08-09 10:51:43] 
+[4] Stratifying METABRIC samples...
+[2026-08-09 10:51:43] 
+    METABRIC Stratification Summary:
+[2026-08-09 10:51:43]     Stable_Early: 28 (8.8%)
+[2026-08-09 10:51:43]     Unstable_Early: 0 (0.0%)
+[2026-08-09 10:51:43]     Stable_Late: 0 (0.0%)
+[2026-08-09 10:51:43]     Unstable_Late: 292 (91.2%)
+[2026-08-09 10:51:43] 
+[5] Saving results...
+[2026-08-09 10:51:43]     Saved METABRIC projected results: Tables/metabric_projected_results.csv
+[2026-08-09 10:51:43] 
+[6] Generating visualizations...
+[2026-08-09 10:51:45]     Saved TCGA+METABRIC overlay: Figures/metabric_tcga_overlay.png
+[2026-08-09 10:51:47]     Saved METABRIC stratification: Figures/metabric_stratification.png
+[2026-08-09 10:51:47] 
+[7] Generating validation report...
+[2026-08-09 10:51:47]     Saved validation report: metabric_validation_report.txt
+[2026-08-09 10:51:47] 
+================================================================================
+[2026-08-09 10:51:47] X6 — METABRIC EXTERNAL VALIDATION COMPLETE
+[2026-08-09 10:51:47] ================================================================================
+[2026-08-09 10:51:47] 
+Results saved to: D:/Baashi/TNBC_project\PhaseB5_PhysicsLayer/GapFixing_2026/Rebuild_v2_Continuous/X6_ClinicalTranslation/Results/METABRIC_Validation
+[2026-08-09 10:51:47] 
+Files generated:
+[2026-08-09 10:51:47]   - Tables/metabric_projected_results.csv
+[2026-08-09 10:51:47]   - Figures/metabric_tcga_overlay.png
+[2026-08-09 10:51:47]   - Figures/metabric_stratification.png
+[2026-08-09 10:51:47]   - metabric_validation_report.txt
+[2026-08-09 10:51:47] 
+================================================================================
